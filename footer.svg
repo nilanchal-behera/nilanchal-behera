@@ -1,0 +1,72 @@
+<svg width="900" height="140" viewBox="0 0 900 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="900" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061021" />
+      <stop offset="50%" stop-color="#0A192F" />
+      <stop offset="100%" stop-color="#112240" />
+    </linearGradient>
+
+    <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0A192F" />
+      <stop offset="25%" stop-color="#D4AF37" />
+      <stop offset="50%" stop-color="#FDE68A" />
+      <stop offset="75%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#0A192F" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0A192F" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .wave-1 {
+      animation: shiftWave 8s ease-in-out infinite alternate;
+    }
+    .wave-2 {
+      animation: shiftWave 11s ease-in-out infinite alternate-reverse;
+    }
+    @keyframes shiftWave {
+      0% { transform: translateX(-30px); }
+      100% { transform: translateX(30px); }
+    }
+    .twinkle-1 { animation: blink 2.6s ease-in-out infinite; }
+    .twinkle-2 { animation: blink 3.4s ease-in-out infinite 0.8s; }
+    .twinkle-3 { animation: blink 2.9s ease-in-out infinite 1.4s; }
+    @keyframes blink {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    .shimmer-bar {
+      animation: shimmer 4s ease-in-out infinite;
+    }
+    @keyframes shimmer {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+  </style>
+
+  
+  <rect width="900" height="140" rx="14" fill="url(#footerBg)" />
+  <rect x="1.5" y="1.5" width="897" height="137" rx="12.5" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.5" />
+
+  
+  <path class="wave-1" d="M -50 95 Q 150 55 350 95 T 750 95 T 950 95 L 950 140 L -50 140 Z" fill="url(#waveGrad)" />
+  <path class="wave-2" d="M -50 110 Q 180 75 400 110 T 850 110 T 980 110 L 980 140 L -50 140 Z" fill="url(#waveGrad)" opacity="0.6" />
+
+  
+  <circle class="twinkle-1" cx="110" cy="42" r="2.5" fill="#F5C518" />
+  <circle class="twinkle-2" cx="215" cy="96" r="2" fill="#FDE68A" />
+  <circle class="twinkle-3" cx="715" cy="38" r="2.5" fill="#F5C518" />
+  <circle class="twinkle-1" cx="805" cy="88" r="2" fill="#FDE68A" />
+
+  
+  <rect class="shimmer-bar" x="150" y="28" width="600" height="2" rx="1" fill="url(#goldLine)" />
+
+  
+  <text x="450" y="70" text-anchor="middle" fill="#FDE68A" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" letter-spacing="3.5">STAY CURIOUS · KEEP BUILDING</text>
+
+  
+  <text x="450" y="102" text-anchor="middle" fill="#94A3B8" font-family="Consolas, monospace" font-size="12.5" letter-spacing="1.4">DESIGNED BY NILANCHAL BEHERA  |  DATA SCIENCE &amp; AI/ML</text>
+</svg>

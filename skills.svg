@@ -1,0 +1,82 @@
+<svg width="900" height="270" viewBox="0 0 900 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A192F" />
+      <stop offset="100%" stop-color="#112240" />
+    </linearGradient>
+    <linearGradient id="barGold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8860B" />
+      <stop offset="60%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .bar {
+      transform-origin: left;
+      animation: fillBar 1.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes fillBar {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    .label {
+      font-family: 'Segoe UI', Ubuntu, sans-serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      fill: #E2E8F0;
+    }
+    .pct {
+      font-family: Consolas, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      fill: #F5C518;
+    }
+  </style>
+
+  
+  <rect width="900" height="270" rx="14" fill="url(#cardBg)" />
+  <rect x="1.5" y="1.5" width="897" height="267" rx="12.5" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1.5" />
+
+  
+  <text x="36" y="42" fill="#FDE68A" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">TECHNICAL PROFICIENCY MATRIX</text>
+  <line x1="36" y1="56" x2="864" y2="56" stroke="#1E3A5F" stroke-width="1" />
+
+  
+  
+  <text x="36" y="92" class="label">Python (OOP, Logic &amp; Functional)</text>
+  <text x="392" y="92" class="pct">90%</text>
+  <rect x="36" y="102" width="385" height="10" rx="5" fill="#1E293B" />
+  <rect class="bar" x="36" y="102" width="346" height="10" rx="5" fill="url(#barGold)" />
+
+  
+  <text x="36" y="152" class="label">Pandas &amp; NumPy (Data Wrangling)</text>
+  <text x="392" y="152" class="pct">85%</text>
+  <rect x="36" y="162" width="385" height="10" rx="5" fill="#1E293B" />
+  <rect class="bar" x="36" y="162" width="327" height="10" rx="5" fill="url(#barGold)" />
+
+  
+  <text x="36" y="212" class="label">SQL &amp; Relational Databases</text>
+  <text x="392" y="212" class="pct">82%</text>
+  <rect x="36" y="222" width="385" height="10" rx="5" fill="#1E293B" />
+  <rect class="bar" x="36" y="222" width="315" height="10" rx="5" fill="url(#barGold)" />
+
+  
+  
+  <text x="475" y="92" class="label">Microsoft Excel (Dashboards &amp; Formulas)</text>
+  <text x="831" y="92" class="pct">88%</text>
+  <rect x="475" y="102" width="385" height="10" rx="5" fill="#1E293B" />
+  <rect class="bar" x="475" y="102" width="339" height="10" rx="5" fill="url(#barGold)" />
+
+  
+  <text x="475" y="152" class="label">HTML5 &amp; CSS3 (Web Interfaces)</text>
+  <text x="831" y="152" class="pct">85%</text>
+  <rect x="475" y="162" width="385" height="10" rx="5" fill="#1E293B" />
+  <rect class="bar" x="475" y="162" width="327" height="10" rx="5" fill="url(#barGold)" />
+
+  
+  <text x="475" y="212" class="label">Machine Learning &amp; Predictive Modeling</text>
+  <text x="831" y="212" class="pct">78%</text>
+  <rect x="475" y="222" width="385" height="10" rx="5" fill="#1E293B" />
+  <rect class="bar" x="475" y="222" width="300" height="10" rx="5" fill="url(#barGold)" />
+</svg>
